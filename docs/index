@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Catholic Churches of Ireland</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+html,body{
+    margin:0;
+    padding:0;
+    overflow-x:hidden;
+    font-family:'Montserrat',sans-serif;
+    color:#444;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+.hero{
+    position:relative;
+    height:750px;
+    overflow:hidden;
+}
+
+.hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center 40%;
+    filter:brightness(.55);
+}
+
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:90%;
+    max-width:1000px;
+    text-align:center;
+    z-index:100;
+}
+
+.hero-text h1{
+    color:#E8DC7A;
+    font-size:4rem;
+    margin-bottom:20px;
+    text-shadow:0 3px 10px rgba(0,0,0,.6);
+}
+
+.hero-text p{
+    color:#FFFEE8;
+    font-size:1.25rem;
+    line-height:1.8;
+    margin-bottom:30px;
+    text-shadow:0 2px 6px rgba(0,0,0,.6);
+}
+
+.button{
+    display:inline-block;
+    padding:15px 35px;
+    background:rgba(255,255,255,.9);
+    color:#555000;
+    font-weight:700;
+    text-decoration:none;
+    border-radius:10px;
+}
+
+.section{
+    padding:70px 20px;
+}
+
+.container{
+    width:min(1200px,95%);
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    color:#555000;
+    font-size:2.8rem;
+    margin-bottom:30px;
+}
+
+.section-text{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.9;
+}
+
+.stats{
+    background:#f7f7f7;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+
+.stat{
+    background:white;
+    padding:40px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.stat h3{
+    color:#C4A339;
+    font-size:3rem;
+    margin:0;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about-grid img{
+    width:100%;
+    border-radius:15px;
+}
+
+.about-grid p{
+    margin-bottom:20px;
+    line-height:1.9;
+}
+
+.feature-section{
+    background:#fafafa;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.feature h3{
+    color:#555000;
+}
+
+.dark-section{
+    background:#29303A;
+    color:white;
+}
+
+.dark-section .section-title{
+    color:#E8DC7A;
+}
+
+.dark-section p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.9;
+}
+
+.cta{
+    text-align:center;
+}
+
+.cta p{
+    max-width:900px;
+    margin:0 auto 30px;
+}
+
+.footer-button{
+    display:inline-block;
+    padding:15px 35px;
+    background:#D5BE69;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:700;
+}
+
+@media(max-width:900px){
+
+    .hero{
+        height:650px;
+    }
+
+    .hero-text h1{
+        font-size:2.5rem;
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-title{
+        font-size:2rem;
+    }
+}
+
+</style>
+</head>
+<script>
+
+const images = [
+    "picture1.jpg",
+    "picture2.jpg",
+    "picture3.jpg",
+    "picture4.jpg",
+    "picture5.jpg",
+    "picture6.jpg",
+    "picture7.jpg",
+    "picture8.jpg",
+    "picture9.jpg",
+    "picture10.jpg"
+];
+
+let current = 0;
+
+setInterval(() => {
+
+    current++;
+
+    if(current >= images.length){
+        current = 0;
+    }
+
+    document.getElementById("heroImage").src = images[current];
+
+}, 5000);
+
+</script>
+<body>
+
+<div id="header"></div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <img id="heroImage"
+         src="picture1.jpg"
+         alt="Catholic Church">
+
+    <div class="hero-text">
+
+        <h1>
+            Map of all Catholic Churches on the Island of Ireland
+        </h1>
+
+        <p>
+            A project dedicated to mapping every Catholic Church that is in use in Ireland.
+            Sorted by diocese and parish boundaries. This project is partially open source
+            so please contact me if you notice any errors, Catholic churches that are not
+            included or any outdated information.
+        </p>
+
+        <a href="ireland.html" class="button">
+            Enter Map of Ireland
+        </a>
+
+    </div>
+
+</section>
+
+<!-- INTRO -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div>
+
+                <h2 class="section-title" style="text-align:left;">
+                    Welcome to Catholic Churches of Ireland
+                </h2>
+
+                <p style="line-height:1.9;">
+                    This project is specifically dedicated to all of our Irish Catholic saints but especially Saint Brendan the Navigator,
+                    the first European to cross the Atlantic, and a very holy man in early Christian Ireland.
+                </p>
+
+                <p style="line-height:1.9;">
+                    I aim to make it easy for any new or old Catholics to find the closest church to them with ease.
+                    It is completely self-made and self-funded.
+                </p>
+
+                <p style="line-height:1.9;">
+                    I believe this is also the only full map of current Catholic churches across all 26 dioceses of Ireland.
+                </p>
+
+                <p style="line-height:1.9;">
+                    <strong>Note:</strong> As there is a heavy density of churches in many city areas, some of them might not yet have fully correct parish information. I am currently in the process of updating this.
+                </p>
+
+            </div>
+
+            <div style="text-align:center;">
+
+                <img src="StBrendan.jpg"
+                     alt="St Brendan the Navigator"
+                     style="
+                        width:100%;
+                        max-width:350px;
+                        margin-top:120px;
+                        border-radius:15px;
+                        box-shadow:0 10px 25px rgba(0,0,0,.15);
+                     ">
+
+                <p style="
+                    margin-top:12px;
+                    color:#666;
+                    font-style:italic;
+                ">
+                    St Brendan the Navigator
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="section stats">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Project Coverage
+        </h2>
+
+        <div class="stats-grid">
+
+            <div class="stat">
+                <h3>3000+</h3>
+                <p>Churches</p>
+            </div>
+
+            <div class="stat">
+                <h3>1000+</h3>
+                <p>Parishes</p>
+            </div>
+
+            <div class="stat">
+                <h3>26</h3>
+                <p>Dioceses</p>
+            </div>
+
+            <div class="stat">
+                <h3>32</h3>
+                <p>Counties</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div>
+
+                <h2 style="color:#555000;">
+                    About The Project
+                </h2>
+
+                <p>
+                    I aim to make this map as accurate as possible, with each church in their correct Parish and Diocese in order to preserve and record our cultural heritage.
+                </p>
+
+                <p>
+                    All data was compiled by myself from multiple sources such as Google maps, parish websites and Open Street Map.
+                </p>
+
+                <p>
+                    If you notice any errors, please feel free to contact me, my information is on this page.
+                </p>
+
+            </div>
+
+            <div>
+
+                <img src="picture.jpg" alt="Church">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<div id="footer"></div>
+
+<script>
+fetch("header.html")
+.then(r => r.text())
+.then(d => document.getElementById("header").innerHTML = d);
+
+fetch("footer.html")
+.then(r => r.text())
+.then(d => document.getElementById("footer").innerHTML = d);
+</script>
+
+</body>
+</html>
