@@ -18,179 +18,123 @@ html,body{
     color:#444;
 }
 
-*{
-    box-sizing:border-box;
+*body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#ffffff;
+    color:#333;
 }
 
-.hero{
-    position:relative;
-    height:750px;
-    overflow:hidden;
-}
-
-.hero img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    object-position:center 40%;
-    filter:brightness(.55);
-}
-
-.hero-text{
-    position:absolute;
-    top:50%;
-    left:50%;
-    transform:translate(-50%,-50%);
-    width:90%;
-    max-width:1000px;
-    text-align:center;
-    z-index:100;
-}
-
-.hero-text h1{
-    color:#E8DC7A;
-    font-size:4rem;
-    margin-bottom:20px;
-    text-shadow:0 3px 10px rgba(0,0,0,.6);
-}
-
-.hero-text p{
-    color:#FFFEE8;
-    font-size:1.25rem;
-    line-height:1.8;
-    margin-bottom:30px;
-    text-shadow:0 2px 6px rgba(0,0,0,.6);
-}
-
-.button{
-    display:inline-block;
-    padding:15px 35px;
-    background:rgba(255,255,255,.9);
-    color:#555000;
-    font-weight:700;
-    text-decoration:none;
-    border-radius:10px;
-}
-
-.section{
-    padding:70px 20px;
-}
-
-.container{
-    width:min(1200px,95%);
-    margin:auto;
-}
-
-.section-title{
-    text-align:center;
-    color:#555000;
-    font-size:2.8rem;
-    margin-bottom:30px;
-}
-
-.section-text{
-    max-width:900px;
-    margin:auto;
-    text-align:center;
-    line-height:1.9;
-}
-
-.stats{
-    background:#f7f7f7;
-}
-
-.stats-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:25px;
-    margin-top:50px;
-}
-
-.stat{
+.navbar{
     background:white;
-    padding:40px;
-    text-align:center;
-    border-radius:15px;
-    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 15px rgba(0,0,0,0.08);
 }
 
-.stat h3{
-    color:#C4A339;
-    font-size:3rem;
+.logo h1{
+    color:#1e3a5f;
     margin:0;
 }
 
-.about-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:60px;
-    align-items:center;
+.logo p{
+    margin:0;
+    color:#777;
+    font-size:14px;
 }
 
-.about-grid img{
-    width:100%;
-    border-radius:15px;
-}
-
-.about-grid p{
-    margin-bottom:20px;
-    line-height:1.9;
-}
-
-.feature-section{
-    background:#fafafa;
-}
-
-.feature-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+.nav-links{
+    display:flex;
     gap:25px;
+    list-style:none;
 }
 
-.feature{
-    background:white;
-    padding:35px;
-    border-radius:15px;
-    box-shadow:0 5px 15px rgba(0,0,0,.08);
+.nav-links a{
+    text-decoration:none;
+    color:#1e3a5f;
+    font-weight:600;
 }
 
-.feature h3{
-    color:#555000;
-}
-
-.dark-section{
-    background:#29303A;
+.hero{
+    height:75vh;
+    background:
+        linear-gradient(rgba(30,58,95,0.65),
+        rgba(30,58,95,0.65)),
+        url('images/catholic-school.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
     color:white;
 }
 
-.dark-section .section-title{
-    color:#E8DC7A;
+.hero h1{
+    font-size:3.5rem;
+    margin-bottom:20px;
 }
 
-.dark-section p{
-    max-width:900px;
+.hero p{
+    font-size:1.3rem;
+    max-width:700px;
     margin:auto;
-    text-align:center;
-    line-height:1.9;
 }
 
-.cta{
-    text-align:center;
-}
-
-.cta p{
-    max-width:900px;
-    margin:0 auto 30px;
-}
-
-.footer-button{
+.btn{
     display:inline-block;
-    padding:15px 35px;
-    background:#D5BE69;
-    color:black;
+    margin-top:25px;
+    background:#d4a017;
+    color:white;
+    padding:14px 32px;
+    border-radius:50px;
     text-decoration:none;
-    border-radius:10px;
-    font-weight:700;
+    font-weight:bold;
+}
+
+.welcome,
+.mission{
+    padding:80px 12%;
+    text-align:center;
+}
+
+.welcome h2,
+.mission h2{
+    color:#1e3a5f;
+    margin-bottom:20px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:60px 10%;
+    background:#f8f9fb;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:16px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#1e3a5f;
+}
+
+footer{
+    background:#1e3a5f;
+    color:white;
+    text-align:center;
+    padding:25px;
 }
 
 @media(max-width:900px){
@@ -245,190 +189,83 @@ setInterval(() => {
 
 </script>
 <body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>NCSPA Ireland</h1>
+                <p>National Catholic Schools Parents' Association</p>
+            </div>
 
-<div id="header"></div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Schools</a></li>
+                <li><a href="#">Parents</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<!-- HERO -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <h1>Supporting Catholic Education Across Ireland</h1>
+            <p>
+                Empowering parents, strengthening schools,
+                and nurturing faith-filled communities.
+            </p>
 
-<section class="hero">
+            <a href="#" class="btn">Learn More</a>
+        </div>
+    </section>
 
-    <img id="heroImage"
-         src="picture1.jpg"
-         alt="Catholic Church">
-
-    <div class="hero-text">
-
-        <h1>
-            Map of all Catholic Churches on the Island of Ireland
-        </h1>
+    <section class="welcome">
+        <h2>Welcome to NCSPA Ireland</h2>
 
         <p>
-            A project dedicated to mapping every Catholic Church that is in use in Ireland.
-            Sorted by diocese and parish boundaries. This project is partially open source
-            so please contact me if you notice any errors, Catholic churches that are not
-            included or any outdated information.
+            The National Catholic Schools Parents' Association works alongside
+            parents, schools, and parishes to support Catholic education
+            throughout Ireland.
         </p>
+    </section>
 
-        <a href="ireland.html" class="button">
-            Enter Map of Ireland
-        </a>
+    <section class="features">
 
-    </div>
-
-</section>
-
-<!-- INTRO -->
-
-<section class="section">
-
-    <div class="container">
-
-        <div class="about-grid">
-
-            <div>
-
-                <h2 class="section-title" style="text-align:left;">
-                    Welcome to Catholic Churches of Ireland
-                </h2>
-
-                <p style="line-height:1.9;">
-                    This project is specifically dedicated to all of our Irish Catholic saints but especially Saint Brendan the Navigator,
-                    the first European to cross the Atlantic, and a very holy man in early Christian Ireland.
-                </p>
-
-                <p style="line-height:1.9;">
-                    I aim to make it easy for any new or old Catholics to find the closest church to them with ease.
-                    It is completely self-made and self-funded.
-                </p>
-
-                <p style="line-height:1.9;">
-                    I believe this is also the only full map of current Catholic churches across all 26 dioceses of Ireland.
-                </p>
-
-                <p style="line-height:1.9;">
-                    <strong>Note:</strong> As there is a heavy density of churches in many city areas, some of them might not yet have fully correct parish information. I am currently in the process of updating this.
-                </p>
-
-            </div>
-
-            <div style="text-align:center;">
-
-                <img src="StBrendan.jpg"
-                     alt="St Brendan the Navigator"
-                     style="
-                        width:100%;
-                        max-width:350px;
-                        margin-top:120px;
-                        border-radius:15px;
-                        box-shadow:0 10px 25px rgba(0,0,0,.15);
-                     ">
-
-                <p style="
-                    margin-top:12px;
-                    color:#666;
-                    font-style:italic;
-                ">
-                    St Brendan the Navigator
-                </p>
-
-            </div>
-
+        <div class="card">
+            <h3>Parents</h3>
+            <p>
+                Guidance, resources, and support for families involved in
+                Catholic education.
+            </p>
         </div>
 
-    </div>
-
-</section>
-
-<!-- STATS -->
-
-<section class="section stats">
-
-    <div class="container">
-
-        <h2 class="section-title">
-            Project Coverage
-        </h2>
-
-        <div class="stats-grid">
-
-            <div class="stat">
-                <h3>3000+</h3>
-                <p>Churches</p>
-            </div>
-
-            <div class="stat">
-                <h3>1000+</h3>
-                <p>Parishes</p>
-            </div>
-
-            <div class="stat">
-                <h3>26</h3>
-                <p>Dioceses</p>
-            </div>
-
-            <div class="stat">
-                <h3>32</h3>
-                <p>Counties</p>
-            </div>
-
+        <div class="card">
+            <h3>Schools</h3>
+            <p>
+                Connecting Catholic schools and sharing best practice.
+            </p>
         </div>
 
-    </div>
-
-</section>
-
-<!-- ABOUT -->
-
-<section class="section">
-
-    <div class="container">
-
-        <div class="about-grid">
-
-            <div>
-
-                <h2 style="color:#555000;">
-                    About The Project
-                </h2>
-
-                <p>
-                    I aim to make this map as accurate as possible, with each church in their correct Parish and Diocese in order to preserve and record our cultural heritage.
-                </p>
-
-                <p>
-                    All data was compiled by myself from multiple sources such as Google maps, parish websites and Open Street Map.
-                </p>
-
-                <p>
-                    If you notice any errors, please feel free to contact me, my information is on this page.
-                </p>
-
-            </div>
-
-            <div>
-
-                <img src="picture.jpg" alt="Church">
-
-            </div>
-
+        <div class="card">
+            <h3>Faith & Values</h3>
+            <p>
+                Promoting the Catholic ethos and values within education.
+            </p>
         </div>
 
-    </div>
+    </section>
 
-</section>
+    <section class="mission">
+        <h2>Our Mission</h2>
 
+        <p>
+            To foster strong partnerships between home, school, and parish,
+            ensuring every child benefits from a faith-centred education.
+        </p>
+    </section>
 
-<div id="footer"></div>
-
-<script>
-fetch("header.html")
-.then(r => r.text())
-.then(d => document.getElementById("header").innerHTML = d);
-
-fetch("footer.html")
-.then(r => r.text())
-.then(d => document.getElementById("footer").innerHTML = d);
-</script>
-
+    <footer>
+        <p>© 2026 NCSPA Ireland | National Catholic Schools Parents' Association</p>
+    </footer>
 </body>
 </html>
