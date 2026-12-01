@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Catholic Churches of Ireland</title>
+<title>NCSPA Ireland</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
@@ -15,111 +16,109 @@ html,body{
     padding:0;
     overflow-x:hidden;
     font-family:'Montserrat',sans-serif;
-    color:#444;
-}
-
-*body{
-    margin:0;
-    font-family:'Segoe UI',sans-serif;
     background:#ffffff;
     color:#333;
 }
 
-.navbar{
-    background:white;
-    padding:20px 8%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    box-shadow:0 2px 15px rgba(0,0,0,0.08);
+*{
+    box-sizing:border-box;
 }
 
-.logo h1{
-    color:#1e3a5f;
-    margin:0;
-}
-
-.logo p{
-    margin:0;
-    color:#777;
-    font-size:14px;
-}
-
-.nav-links{
-    display:flex;
-    gap:25px;
-    list-style:none;
-}
-
-.nav-links a{
-    text-decoration:none;
-    color:#1e3a5f;
-    font-weight:600;
-}
+/* HERO */
 
 .hero{
     height:75vh;
+    min-height:600px;
     background:
-        linear-gradient(rgba(30,58,95,0.65),
-        rgba(30,58,95,0.65)),
-        url('images/catholic-school.jpg');
+        linear-gradient(rgba(30,58,95,.75),
+        rgba(30,58,95,.75)),
+        url('hero.jpg');
     background-size:cover;
     background-position:center;
     display:flex;
     align-items:center;
     justify-content:center;
     text-align:center;
-    color:white;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:900px;
 }
 
 .hero h1{
-    font-size:3.5rem;
+    font-size:4rem;
+    color:white;
     margin-bottom:20px;
 }
 
 .hero p{
     font-size:1.3rem;
-    max-width:700px;
-    margin:auto;
+    color:white;
+    line-height:1.8;
+    margin-bottom:35px;
 }
 
 .btn{
     display:inline-block;
-    margin-top:25px;
-    background:#d4a017;
+    padding:15px 35px;
+    background:#D4A017;
     color:white;
-    padding:14px 32px;
-    border-radius:50px;
     text-decoration:none;
-    font-weight:bold;
+    border-radius:50px;
+    font-weight:700;
+    transition:.3s;
 }
 
-.welcome,
-.mission{
-    padding:80px 12%;
+.btn:hover{
+    background:#b8870d;
+}
+
+/* GENERAL */
+
+.section{
+    padding:80px 20px;
+}
+
+.container{
+    width:min(1200px,95%);
+    margin:auto;
+}
+
+.section-title{
     text-align:center;
+    color:#1E3A5F;
+    font-size:2.8rem;
+    margin-bottom:30px;
 }
 
-.welcome h2,
-.mission h2{
-    color:#1e3a5f;
-    margin-bottom:20px;
+.section-text{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    line-height:1.9;
+    font-size:1.1rem;
 }
+
+/* FEATURES */
 
 .features{
+    background:#f7f9fc;
+}
+
+.feature-grid{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
     gap:30px;
-    padding:60px 10%;
-    background:#f8f9fb;
+    margin-top:50px;
 }
 
 .card{
     background:white;
     padding:35px;
-    border-radius:16px;
-    box-shadow:0 5px 20px rgba(0,0,0,0.08);
-    transition:0.3s;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
 }
 
 .card:hover{
@@ -127,122 +126,326 @@ html,body{
 }
 
 .card h3{
-    color:#1e3a5f;
+    color:#1E3A5F;
 }
 
+/* STATS */
 
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+
+.stat{
+    background:white;
+    padding:40px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.stat h3{
+    font-size:3rem;
+    color:#D4A017;
+    margin:0;
+}
+
+.stat p{
+    margin-top:10px;
+}
+
+/* NEWS */
+
+.news-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.news-card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.news-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.news-content{
+    padding:25px;
+}
+
+.news-content h3{
+    color:#1E3A5F;
+}
+
+/* CTA */
+
+.cta{
+    background:#1E3A5F;
+    color:white;
+    text-align:center;
+}
+
+.cta h2{
+    color:white;
+    font-size:2.8rem;
+}
+
+.cta p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+/* MOBILE */
 
 @media(max-width:900px){
 
-    .hero{
-        height:650px;
-    }
-
-    .hero-text h1{
+    .hero h1{
         font-size:2.5rem;
     }
 
-    .about-grid{
-        grid-template-columns:1fr;
+    .hero p{
+        font-size:1.1rem;
     }
 
     .section-title{
         font-size:2rem;
     }
+
 }
 
 </style>
+
 </head>
-<script>
 
-const images = [
-    "picture1.jpg",
-    "picture2.jpg",
-    "picture3.jpg",
-    "picture4.jpg",
-    "picture5.jpg",
-    "picture6.jpg",
-    "picture7.jpg",
-    "picture8.jpg",
-    "picture9.jpg",
-    "picture10.jpg"
-];
-
-let current = 0;
-
-setInterval(() => {
-
-    current++;
-
-    if(current >= images.length){
-        current = 0;
-    }
-
-    document.getElementById("heroImage").src = images[current];
-
-}, 5000);
-
-</script>
 <body>
-   
 
-    <section class="hero">
-        <div class="hero-overlay">
-            <h1>Supporting Catholic Education Across Ireland</h1>
-            <p>
-                Empowering parents, strengthening schools,
-                and nurturing faith-filled communities.
-            </p>
+<div id="header"></div>
 
-            <a href="#" class="btn">Learn More</a>
-        </div>
-    </section>
+<section class="hero">
 
-    <section class="welcome">
-        <h2>Welcome to NCSPA Ireland</h2>
+    <div class="hero-content">
+
+        <h1>
+            National Catholic Schools Parents' Association
+        </h1>
 
         <p>
-            The National Catholic Schools Parents' Association works alongside
-            parents, schools, and parishes to support Catholic education
-            throughout Ireland.
+            Supporting parents, schools and communities across Ireland
+            in promoting excellence in Catholic education, faith
+            formation and strong school partnerships.
         </p>
-    </section>
 
-    <section class="features">
+        <a href="about.html" class="btn">
+            Learn More
+        </a>
 
-        <div class="card">
-            <h3>Parents</h3>
-            <p>
-                Guidance, resources, and support for families involved in
-                Catholic education.
-            </p>
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Welcome to NCSPA Ireland
+        </h2>
+
+        <p class="section-text">
+            The National Catholic Schools Parents' Association works alongside parents,
+            school leaders, parishes and educational partners to strengthen Catholic
+            education throughout Ireland. We advocate for meaningful parental involvement
+            and support the development of vibrant faith-centred school communities.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="section features">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Our Work
+        </h2>
+
+        <div class="feature-grid">
+
+            <div class="card">
+                <h3>Parents</h3>
+                <p>
+                    Providing information, guidance and support for parents in Catholic schools.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Schools</h3>
+                <p>
+                    Supporting school communities and encouraging partnership between home and school.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Faith & Values</h3>
+                <p>
+                    Promoting the Catholic ethos and values that underpin Catholic education.
+                </p>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>Schools</h3>
-            <p>
-                Connecting Catholic schools and sharing best practice.
-            </p>
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            NCSPA in Numbers
+        </h2>
+
+        <div class="stats-grid">
+
+            <div class="stat">
+                <h3>26</h3>
+                <p>Dioceses</p>
+            </div>
+
+            <div class="stat">
+                <h3>32</h3>
+                <p>Counties</p>
+            </div>
+
+            <div class="stat">
+                <h3>250+</h3>
+                <p>Catholic Schools</p>
+            </div>
+
+            <div class="stat">
+                <h3>10,000+</h3>
+                <p>Families Represented</p>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>Faith & Values</h3>
-            <p>
-                Promoting the Catholic ethos and values within education.
-            </p>
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Latest News
+        </h2>
+
+        <div class="news-grid">
+
+            <div class="news-card">
+
+                <img src="news1.jpg" alt="News">
+
+                <div class="news-content">
+
+                    <h3>Parent Engagement</h3>
+
+                    <p>
+                        Discover how parents can play a central role in supporting Catholic education.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="news-card">
+
+                <img src="news2.jpg" alt="News">
+
+                <div class="news-content">
+
+                    <h3>School Partnerships</h3>
+
+                    <p>
+                        Strengthening relationships between parents, schools and parish communities.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="news-card">
+
+                <img src="news3.jpg" alt="News">
+
+                <div class="news-content">
+
+                    <h3>Resources & Guidance</h3>
+
+                    <p>
+                        Access useful resources and support materials for Catholic school families.
+                    </p>
+
+                </div>
+
+            </div>
+
         </div>
 
-    </section>
+    </div>
 
-    <section class="mission">
-        <h2>Our Mission</h2>
+</section>
+
+<section class="section cta">
+
+    <div class="container">
+
+        <h2>
+            Working Together for Catholic Education
+        </h2>
 
         <p>
-            To foster strong partnerships between home, school, and parish,
-            ensuring every child benefits from a faith-centred education.
+            Join us in promoting strong Catholic school communities and ensuring
+            parents remain active partners in their children's educational journey.
         </p>
-    </section>
 
-    <
+        <a href="contact.html" class="btn">
+            Get Involved
+        </a>
+
+    </div>
+
+</section>
+
+<div id="footer"></div>
+
+<script>
+fetch('header.html')
+.then(response => response.text())
+.then(data => {
+    document.getElementById('header').innerHTML = data;
+});
+
+fetch('footer.html')
+.then(response => response.text())
+.then(data => {
+    document.getElementById('footer').innerHTML = data;
+});
+</script>
+
 </body>
 </html>
