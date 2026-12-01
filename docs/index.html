@@ -27,21 +27,47 @@ html,body{
 /* HERO */
 
 .hero{
-    height:75vh;
-    min-height:600px;
-    background:
-        linear-gradient(rgba(30,58,95,.75),
-        rgba(30,58,95,.75)),
-        url('hero.jpg');
-    background-size:cover;
-    background-position:center;
+    position:relative;
+    height:60vh;
+    min-height:500px;
+    overflow:hidden;
     display:flex;
     align-items:center;
     justify-content:center;
     text-align:center;
+}
+
+.hero img{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:1;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(30,58,95,.65);
+    z-index:2;
+}
+
+.hero-content{
+    position:relative;
+    z-index:3;
+    max-width:900px;
     padding:20px;
 }
 
+.hero h1{
+    font-size:3.2rem;
+    color:white;
+}
+
+.hero p{
+    color:white;
+}
 .hero-content{
     max-width:900px;
 }
@@ -227,12 +253,44 @@ html,body{
 </style>
 
 </head>
+<script>
 
+const images = [
+    "picture1.jpg",
+    "picture2.jpg",
+    "picture3.jpg",
+    "picture4.jpg",
+    "picture5.jpg",
+    "picture6.jpg",
+    "picture7.jpg",
+    "picture8.jpg"
+];
+
+let currentImage = 0;
+
+setInterval(() => {
+
+    currentImage++;
+
+    if(currentImage >= images.length){
+        currentImage = 0;
+    }
+
+    document.getElementById("heroImage").src =
+        images[currentImage];
+
+}, 5000);
+
+</script>
 <body>
 
 <div id="header"></div>
 
 <section class="hero">
+
+    <img id="heroImage"
+         src="picture1.jpg"
+         alt="NCSPA Ireland">
 
     <div class="hero-content">
 
